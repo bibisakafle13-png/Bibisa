@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Animation</title>
+        <style>
+        body{
+            margin:0;
+            height:100vh;
+            background-color: lightblue;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            
+        }
+            .container{
+              border:2px solid red;
+              height:300px;
+              width:300px;
+              border-radius:50%;
+              animation:orbit 2s linear infinite;
+            }
+            .box{
+                height:100px;
+                width:100px;
+                background-color: peachpuff;
+                animation-name:orbit;
+                animation-duration:2s;
+                animation-iteration-count:infinite;
+                animation-direction: linear;
+                border-radius: 50%;
+                 
+            }
+            @keyframes circle {
+                0%{
+                    trasform: translate(0,0);
+                }
+                25%{
+                    transform:translate(200px,0);
+                }
+                50%{
+                    transform:(200px,200px);
+                }
+                75%{
+                    transform:(0,200px);
+
+                }
+
+            }
+            @keyframes orbit{
+                from{
+                    transform:rotate(0);
+                }
+                to{
+                    transform:rotate(360deg);
+                }
+
+            }
+            
+        </style>
+    </head>
+    <body>
+
+     <div class="container">
+     <div class="box"></div>
+     </div>
+        
+</body>
+</html>

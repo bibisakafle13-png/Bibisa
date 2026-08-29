@@ -1,0 +1,28 @@
+*{
+    box-sizing: border-box;
+}
+.container{
+    border:2px solid blue;
+    height:300px;
+    display:flex;
+    flex-direction:row;
+    flex-wrap:wrap-reverse;
+    justify-content:center;
+    align-items:start;
+    gap:20px;
+
+
+
+}
+.box{
+    border:2px solid red;
+    margin:10px 0;
+}
+#box1{
+    order:2;
+    flex-grow:1;
+}
+#box4{
+    order:3;
+
+}

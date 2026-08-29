@@ -1,0 +1,32 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.container{
+    border:2px solid blue;
+    height:300px;
+    display:grid;
+    align-self: start;
+    grid-template-columns:2px;
+    /* grid-direction:row;
+    grid-wrap:wrap-reverse;
+    justify-content:center;
+    align-items:start;
+    gap:20px; */
+
+
+
+}
+.box{
+    border:2px solid red;
+    padding:10px 50px;
+}
+/* #box1{ */
+    order:2;
+    flex-grow:1;
+/* } */
+/* #box4{ */
+    /* order:3; */
+
+/* } */
